@@ -1,0 +1,11 @@
+aif360[AdversarialDebiasing,LFR,Reductions,notebooks]
+pandas
+numpy
+scikit-learn
+matplotlib
+jupyter
+jupyterlab
+lime
+cvxpy
+requests
+seaborn
